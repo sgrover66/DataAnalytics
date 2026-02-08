@@ -1,0 +1,12 @@
+EmpID,Name,Department,Experience,Attendance,TrainingHours,PerformanceScore,Salary
+101,Amit,IT,5.0,92,40.0,85,60000
+102,Neha,HR,2.0,85,30.0,78,40000
+103,Rahul,IT,7.0,88,50.0,90,75000
+104,Priya,Sales,3.0,90,25.0,72,50000
+105,Rohan,Finance,,70,20.0,65,90000
+106,Simran,HR,4.0,95,,88,45000
+107,Karan,Sales,6.0,60,35.0,70,65000
+108,Pooja,IT,1.0,80,15.0,60,35000
+109,Vikas,Finance,10.0,98,60.0,95,100000
+110,Anita,IT,8.0,85,45.0,92,80000
+110,Anita,IT,8.0,85,45.0,92,80000
